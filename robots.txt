@@ -1,4 +1,4 @@
 User-Agent: *
-Disallow: /api/
+Disallow: /pradyas-makeover/api/
 
-Sitemap: https://pradyas-makeover.purposefulcycle32.chatgpt.site/sitemap.xml
+Sitemap: https://thoompranay-maker.github.io/pradyas-makeover/sitemap.xml
